@@ -1,1 +1,1 @@
-# tiki-tiki-releases
+# supermax releases
